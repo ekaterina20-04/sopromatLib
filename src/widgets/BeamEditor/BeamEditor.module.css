@@ -1,0 +1,161 @@
+.root {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  min-height: 600px;
+}
+
+.controls {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid var(--gray-200);
+  height: fit-content;
+  position: sticky;
+  top: 24px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.sectionTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin: 0 0 8px;
+}
+
+.select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--gray-300);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+}
+
+.slider {
+  width: 100%;
+  margin: 0 0 4px;
+  accent-color: var(--primary-500);
+}
+
+.slider:focus-visible {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 2px;
+}
+
+.value {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.75rem;
+  color: var(--gray-600);
+  margin-bottom: 8px;
+}
+
+.label input[type='range'] {
+  width: 100%;
+}
+
+.label span {
+  font-family: var(--font-mono);
+}
+
+.input {
+  padding: 6px 10px;
+  border: 1px solid var(--gray-300);
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.loadButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  padding: 8px 12px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--primary-600);
+  background: var(--gray-100);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--gray-200);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 2px;
+}
+
+.loadCard {
+  padding: 12px;
+  background: var(--gray-50);
+  border-radius: 8px;
+  margin-bottom: 8px;
+  border: 1px solid var(--gray-200);
+}
+
+.loadType {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.removeBtn {
+  margin-top: 8px;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  color: var(--danger-500);
+  background: transparent;
+  border: 1px solid var(--danger-500);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.removeBtn:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.tooltipBox {
+  margin-top: 16px;
+  padding: 12px;
+  background: var(--primary-500);
+  color: white;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.diagramArea {
+  min-width: 0;
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid var(--gray-200);
+}
+
+@media (max-width: 900px) {
+  .root {
+    grid-template-columns: 1fr;
+  }
+
+  .controls {
+    position: static;
+  }
+}

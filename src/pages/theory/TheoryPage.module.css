@@ -1,0 +1,92 @@
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--gray-600);
+  margin: 0 0 32px;
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section {
+  background: white;
+  border: 1px solid var(--gray-200);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.sectionHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--gray-900);
+  background: var(--gray-50);
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.2s ease;
+}
+
+.sectionHeader:hover {
+  background: var(--gray-100);
+}
+
+.sectionHeader:focus-visible {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 2px;
+}
+
+.chevron {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+}
+
+.sectionContent {
+  padding: 20px;
+  border-top: 1px solid var(--gray-200);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--gray-700);
+}
+
+.sectionContent h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin: 16px 0 8px;
+}
+
+.sectionContent h3:first-child {
+  margin-top: 0;
+}
+
+.sectionContent p {
+  margin: 0 0 8px;
+}
+
+.formula {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  background: var(--gray-100);
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+}

@@ -1,0 +1,32 @@
+.wrapper {
+  position: relative;
+  min-height: 400px;
+}
+
+.svg {
+  display: block;
+}
+
+.diagramGroup {
+  font-size: 12px;
+  font-family: var(--font-mono);
+}
+
+.tooltip {
+  position: absolute;
+  top: 8px;
+  transform: translateX(-50%);
+  padding: 8px 12px;
+  background: var(--gray-900);
+  color: white;
+  border-radius: 8px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  pointer-events: none;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.tooltip div {
+  margin: 2px 0;
+}
